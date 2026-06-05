@@ -1,0 +1,89 @@
+/* ===== Ecoleta - Paleta Sustentável ===== */
+:root {
+  --eco-green-dark: #2E7D32;
+  --eco-green: #4CAF50;
+  --eco-green-light: #81C784;
+  --eco-green-bg: #E8F5E9;
+  --eco-brown: #8D6E63;
+  --eco-brown-light: #A1887F;
+  --eco-brown-bg: #EFEBE9;
+  --eco-text: #263238;
+  --eco-text-secondary: #546E7A;
+  --eco-bg: #FAFAFA;
+  --eco-white: #FFFFFF;
+  --eco-danger: #E53935;
+  --eco-warning: #FB8C00;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--eco-bg);
+  color: var(--eco-text);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== Override PrimeVue theme colors ===== */
+.p-button {
+  background: var(--eco-green) !important;
+  border-color: var(--eco-green) !important;
+}
+.p-button:hover {
+  background: var(--eco-green-dark) !important;
+  border-color: var(--eco-green-dark) !important;
+}
+.p-button.p-button-outlined {
+  background: transparent !important;
+  color: var(--eco-green-dark) !important;
+  border-color: var(--eco-green-dark) !important;
+}
+.p-button.p-button-outlined:hover {
+  background: var(--eco-green-bg) !important;
+}
+.p-button.p-button-secondary {
+  background: var(--eco-brown) !important;
+  border-color: var(--eco-brown) !important;
+}
+.p-button.p-button-secondary:hover {
+  background: var(--eco-brown-light) !important;
+  border-color: var(--eco-brown-light) !important;
+}
+.p-button.p-button-danger {
+  background: var(--eco-danger) !important;
+  border-color: var(--eco-danger) !important;
+}
+
+/* ===== Utility ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--eco-green-dark);
+  margin-bottom: 1.5rem;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: var(--eco-text-secondary);
+  margin-bottom: 2rem;
+}
+
+/* ===== Leaflet fix ===== */
+.leaflet-container {
+  z-index: 1;
+}
